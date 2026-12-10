@@ -1,8 +1,8 @@
 {
-  "total_votes": 196080695.85,
+  "total_votes": 195760601.84,
   "weekly_pool_gmt": 311035.44,
   "cycle": "2026-12-08",
   "changed_at": "2026-12-08T12:21:14Z",
-  "checked_at": "2026-12-08T12:21:14Z",
+  "checked_at": "2026-12-10T19:21:12Z",
   "source": "GoMining app: lock statistics + latest mint cycle (nightly ServiceTap run)"
 }
